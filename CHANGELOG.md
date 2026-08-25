@@ -1,5 +1,8 @@
 # ChangeLog
 
+## 1.0.5 - 2026-08-25
+> Rename nested Request/Response submodels to avoid shadowing gateway.pop.models.Request|Response (fixes Java compile: Builder does not take type parameters).
+
 ## 1.0.4 - 2024-12-17
 > Support subModel in complex array.
 
